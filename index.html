@@ -1,1 +1,626 @@
-<script>document.write(decodeURIComponent(escape(atob("PCFET0NUWVBFIGh0bWw+PGh0bWwgbGFuZz0iZW4iPjxoZWFkPjxtZXRhIGNoYXJzZXQ9IlVURi04Ij48bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEuMCI+PHRpdGxlPm1oc2NjPC90aXRsZT48c2NyaXB0IHNyYz0iaHR0cHM6Ly9jZG5qcy5jbG91ZGZsYXJlLmNvbS9hamF4L2xpYnMvcXJjb2RlanMvMS4wLjAvcXJjb2RlLm1pbi5qcyI+PC9zY3JpcHQ+PHN0eWxlPiA6cm9vdCB7IGNvbG9yLXNjaGVtZTogZGFyazsgZm9udC1mYW1pbHk6IEludGVyLCB1aS1zYW5zLXNlcmlmLCBzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIEJsaW5rTWFjU3lzdGVtRm9udCwgIlNlZ29lIFVJIiwgc2Fucy1zZXJpZjsgYmFja2dyb3VuZDogIzA4MDYwNjsgY29sb3I6ICNmOGZhZmM7IH0gKiB7IGJveC1zaXppbmc6IGJvcmRlci1ib3g7IH0gYm9keSB7IG1pbi1oZWlnaHQ6IDEwMHZoOyBtYXJnaW46IDA7IHBhZGRpbmc6IDI0cHg7IGRpc3BsYXk6IGdyaWQ7IHBsYWNlLWl0ZW1zOiBjZW50ZXI7IGJhY2tncm91bmQ6IHJhZGlhbC1ncmFkaWVudChjaXJjbGUgYXQgMTUlIDEwJSwgcmdiYSgyMzksIDY4LCA2OCwgMC4yKSwgdHJhbnNwYXJlbnQgMzIlKSwgcmFkaWFsLWdyYWRpZW50KGNpcmNsZSBhdCA4NSUgOTAlLCByZ2JhKDEyNywgMjksIDI5LCAwLjE4KSwgdHJhbnNwYXJlbnQgMzIlKSwgbGluZWFyLWdyYWRpZW50KDEzNWRlZywgIzA1MDUwNSAwJSwgIzE2MDcwNyA0OCUsICMwNTA1MDUgMTAwJSk7IH0gLmFwcCB7IHdpZHRoOiBtaW4oMTAwJSwgNTIwcHgpOyB9IC5jYXJkIHsgcGFkZGluZzogMjhweDsgYm9yZGVyOiAxcHggc29saWQgcmdiYSgyMzksIDY4LCA2OCwgMC4xNik7IGJvcmRlci1yYWRpdXM6IDI0cHg7IGJhY2tncm91bmQ6IHJnYmEoMjAsIDEwLCAxMCwgMC44NCk7IGJveC1zaGFkb3c6IDAgMjRweCA3MHB4IHJnYmEoMCwgMCwgMCwgMC41KSwgMCAwIDUwcHggcmdiYSgxMjcsIDI5LCAyOSwgMC4wOCk7IGJhY2tkcm9wLWZpbHRlcjogYmx1cigxOHB4KTsgfSAuaGVhZGVyIHsgbWFyZ2luLWJvdHRvbTogMjRweDsgfSAuaGVhZGVyIGgxIHsgbWFyZ2luOiAwOyBmb250LXNpemU6IDEuN3JlbTsgbGV0dGVyLXNwYWNpbmc6IC0wLjA0ZW07IH0gLmhlYWRlciBwIHsgbWFyZ2luOiA3cHggMCAwOyBjb2xvcjogI2ExYTFhYTsgZm9udC1zaXplOiAwLjkycmVtOyB9IC5maWVsZCB7IGRpc3BsYXk6IGZsZXg7IGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47IGdhcDogOHB4OyB9IC5maWVsZCBsYWJlbCB7IGNvbG9yOiAjZDRkNGQ4OyBmb250LXNpemU6IDAuODJyZW07IGZvbnQtd2VpZ2h0OiA2MDA7IH0gLnVybC1pbnB1dCB7IHdpZHRoOiAxMDAlOyBoZWlnaHQ6IDUycHg7IHBhZGRpbmc6IDAgMTZweDsgYm9yZGVyOiAxcHggc29saWQgIzNmMjQyNDsgYm9yZGVyLXJhZGl1czogMTRweDsgb3V0bGluZTogbm9uZTsgYmFja2dyb3VuZDogIzBkMDgwODsgY29sb3I6ICNmZmY7IGZvbnQtc2l6ZTogMC45NXJlbTsgdHJhbnNpdGlvbjogMC4ycyBlYXNlOyB9IC51cmwtaW5wdXQ6OnBsYWNlaG9sZGVyIHsgY29sb3I6ICM3MTcxN2E7IH0gLnVybC1pbnB1dDpmb2N1cyB7IGJvcmRlci1jb2xvcjogI2VmNDQ0NDsgYm94LXNoYWRvdzogMCAwIDAgNHB4IHJnYmEoMjM5LCA2OCwgNjgsIDAuMTIpOyB9IC5vcHRpb25zIHsgZGlzcGxheTogZmxleDsgZ2FwOiAxMHB4OyBtYXJnaW4tdG9wOiAxNHB4OyB9IC50b2dnbGUgeyBmbGV4OiAxOyBtaW4taGVpZ2h0OiA0OHB4OyBwYWRkaW5nOiA4cHggMTJweDsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOyBnYXA6IDEwcHg7IGJvcmRlcjogMXB4IHNvbGlkICMzZjI0MjQ7IGJvcmRlci1yYWRpdXM6IDE0cHg7IGJhY2tncm91bmQ6ICMwZDA4MDg7IGN1cnNvcjogcG9pbnRlcjsgdXNlci1zZWxlY3Q6IG5vbmU7IHRyYW5zaXRpb246IGJvcmRlci1jb2xvciAwLjJzIGVhc2UsIGJhY2tncm91bmQgMC4ycyBlYXNlOyB9IC50b2dnbGU6aG92ZXIgeyBib3JkZXItY29sb3I6ICM3ZjFkMWQ7IGJhY2tncm91bmQ6ICMxNDA5MDk7IH0gLnRvZ2dsZSBzcGFuIHsgY29sb3I6ICNkNGQ0ZDg7IGZvbnQtc2l6ZTogMC44MnJlbTsgfSAudG9nZ2xlIGlucHV0IHsgd2lkdGg6IDE4cHg7IGhlaWdodDogMThweDsgbWFyZ2luOiAwOyBhY2NlbnQtY29sb3I6ICNlZjQ0NDQ7IH0gLnFyLXNldHRpbmdzIHsgbWFyZ2luLXRvcDogMTRweDsgcGFkZGluZzogMTRweDsgYm9yZGVyOiAxcHggc29saWQgIzNmMjQyNDsgYm9yZGVyLXJhZGl1czogMTRweDsgYmFja2dyb3VuZDogIzBkMDgwODsgfSAucXItc2V0dGluZ3MtdG9wIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOyBtYXJnaW4tYm90dG9tOiAxMHB4OyB9IC5xci1zZXR0aW5ncyBsYWJlbCB7IGNvbG9yOiAjZDRkNGQ4OyBmb250LXNpemU6IDAuODJyZW07IGZvbnQtd2VpZ2h0OiA2MDA7IH0gLmJhZGdlIHsgcGFkZGluZzogNHB4IDhweDsgYm9yZGVyLXJhZGl1czogOTk5cHg7IGJhY2tncm91bmQ6ICMyYTBkMGQ7IGNvbG9yOiAjZmNhNWE1OyBmb250LXNpemU6IDAuNzJyZW07IGZvbnQtd2VpZ2h0OiA3MDA7IH0gaW5wdXRbdHlwZT0icmFuZ2UiXSB7IHdpZHRoOiAxMDAlOyBhY2NlbnQtY29sb3I6ICNlZjQ0NDQ7IGN1cnNvcjogcG9pbnRlcjsgfSAucmVzdWx0IHsgbWFyZ2luLXRvcDogMThweDsgcGFkZGluZzogMjBweDsgYm9yZGVyOiAxcHggc29saWQgcmdiYSgyMzksIDY4LCA2OCwgMC4yNCk7IGJvcmRlci1yYWRpdXM6IDE4cHg7IGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxNDVkZWcsIHJnYmEoNDIsIDE1LCAxNSwgMC45NiksIHJnYmEoMTUsIDcsIDcsIDAuOTYpKTsgYW5pbWF0aW9uOiBhcHBlYXIgMC4yNXMgZWFzZTsgYm94LXNoYWRvdzogaW5zZXQgMCAxcHggMCByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMDI1KTsgfSAucmVzdWx0LXRpdGxlIHsgbWFyZ2luLWJvdHRvbTogMTBweDsgY29sb3I6ICNhMWExYWE7IGZvbnQtc2l6ZTogMC43NXJlbTsgZm9udC13ZWlnaHQ6IDcwMDsgbGV0dGVyLXNwYWNpbmc6IDAuMDhlbTsgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsgfSAuc2hvcnQtbGluayB7IGRpc3BsYXk6IGJsb2NrOyBwYWRkaW5nOiAxMnB4OyBib3JkZXItcmFkaXVzOiAxMnB4OyBiYWNrZ3JvdW5kOiAjMDgwNTA1OyBjb2xvcjogI2Y4NzE3MTsgZm9udC1zaXplOiAwLjlyZW07IGxpbmUtaGVpZ2h0OiAxLjU7IHRleHQtZGVjb3JhdGlvbjogbm9uZTsgb3ZlcmZsb3ctd3JhcDogYW55d2hlcmU7IHRyYW5zaXRpb246IDAuMnMgZWFzZTsgfSAuc2hvcnQtbGluazpob3ZlciB7IGNvbG9yOiAjZmNhNWE1OyBiYWNrZ3JvdW5kOiAjMTAwNzA3OyB9IC5jb3B5LWJ1dHRvbiB7IHdpZHRoOiAxMDAlOyBoZWlnaHQ6IDQ0cHg7IG1hcmdpbi10b3A6IDEwcHg7IGJvcmRlcjogMXB4IHNvbGlkICM3ZjFkMWQ7IGJvcmRlci1yYWRpdXM6IDEycHg7IGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxMzVkZWcsICM5OTFiMWIsICM0NTBhMGEpOyBjb2xvcjogI2ZmZjsgZm9udDogaW5oZXJpdDsgZm9udC1zaXplOiAwLjg0cmVtOyBmb250LXdlaWdodDogNzAwOyBjdXJzb3I6IHBvaW50ZXI7IHRyYW5zaXRpb246IDAuMnMgZWFzZTsgfSAuY29weS1idXR0b246aG92ZXIgeyBib3JkZXItY29sb3I6ICNlZjQ0NDQ7IGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxMzVkZWcsICNiOTFjMWMsICM3ZjFkMWQpOyB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoLTFweCk7IH0gLmNvcHktYnV0dG9uOmFjdGl2ZSB7IHRyYW5zZm9ybTogdHJhbnNsYXRlWSgwKTsgfSAuY29weS1idXR0b24uY29waWVkIHsgYm9yZGVyLWNvbG9yOiAjMTZhMzRhOyBiYWNrZ3JvdW5kOiBsaW5lYXItZ3JhZGllbnQoMTM1ZGVnLCAjMTU4MDNkLCAjMTQ1MzJkKTsgfSAjcXJjb2RlIHsgd2lkdGg6IDE4MHB4OyBoZWlnaHQ6IDE4MHB4OyBtYXJnaW46IDE2cHggYXV0byAwOyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsgb3ZlcmZsb3c6IGhpZGRlbjsgYm9yZGVyLXJhZGl1czogMTZweDsgYmFja2dyb3VuZDogI2ZmZjsgfSAjcXJjb2RlOmVtcHR5IHsgZGlzcGxheTogbm9uZTsgfSAjcXJjb2RlIGNhbnZhcywgI3FyY29kZSBpbWcgeyBkaXNwbGF5OiBibG9jayAhaW1wb3J0YW50OyB3aWR0aDogMTgwcHggIWltcG9ydGFudDsgaGVpZ2h0OiAxODBweCAhaW1wb3J0YW50OyBtYXgtd2lkdGg6IDE4MHB4ICFpbXBvcnRhbnQ7IG1heC1oZWlnaHQ6IDE4MHB4ICFpbXBvcnRhbnQ7IHBhZGRpbmc6IDEwcHg7IG1hcmdpbjogMCAhaW1wb3J0YW50OyBib3JkZXI6IDA7IGJvcmRlci1yYWRpdXM6IDE2cHg7IGJhY2tncm91bmQ6ICNmZmY7IGltYWdlLXJlbmRlcmluZzogcGl4ZWxhdGVkOyBvYmplY3QtZml0OiBjb250YWluOyB9IC5yZWRpcmVjdCB7IHdpZHRoOiBtaW4oMTAwJSwgNTIwcHgpOyBwYWRkaW5nOiAzMnB4OyB0ZXh0LWFsaWduOiBjZW50ZXI7IGJvcmRlcjogMXB4IHNvbGlkIHJnYmEoMjM5LCA2OCwgNjgsIDAuMik7IGJvcmRlci1yYWRpdXM6IDI0cHg7IGJhY2tncm91bmQ6IHJnYmEoMjAsIDEwLCAxMCwgMC44OCk7IGJveC1zaGFkb3c6IDAgMjRweCA3MHB4IHJnYmEoMCwgMCwgMCwgMC41KSwgMCAwIDUwcHggcmdiYSgxMjcsIDI5LCAyOSwgMC4xKTsgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDE4cHgpOyBhbmltYXRpb246IGFwcGVhciAwLjI1cyBlYXNlOyB9IC5yZWRpcmVjdC1pY29uIHsgbWFyZ2luLWJvdHRvbTogMTRweDsgZm9udC1zaXplOiAyLjVyZW07IH0gLnJlZGlyZWN0IGgyIHsgbWFyZ2luOiAwOyBjb2xvcjogI2Y4ZmFmYzsgZm9udC1zaXplOiAxLjI1cmVtOyB9IC5yZWRpcmVjdCBwIHsgbWFyZ2luOiAxMHB4IDAgMDsgY29sb3I6ICNhMWExYWE7IGZvbnQtc2l6ZTogMC45cmVtOyBvdmVyZmxvdy13cmFwOiBhbnl3aGVyZTsgfSAucmVkaXJlY3QtdXJsIHsgZGlzcGxheTogYmxvY2s7IG1hcmdpbi10b3A6IDE0cHg7IHBhZGRpbmc6IDEwcHggMTJweDsgYm9yZGVyLXJhZGl1czogMTJweDsgYmFja2dyb3VuZDogIzA4MDUwNTsgY29sb3I6ICNmODcxNzE7IGZvbnQtc2l6ZTogMC44cmVtOyBvdmVyZmxvdy13cmFwOiBhbnl3aGVyZTsgfSBAa2V5ZnJhbWVzIGFwcGVhciB7IGZyb20geyBvcGFjaXR5OiAwOyB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoNnB4KTsgfSB0byB7IG9wYWNpdHk6IDE7IHRyYW5zZm9ybTogdHJhbnNsYXRlWSgwKTsgfSB9IEBtZWRpYSAobWF4LXdpZHRoOiA1MjBweCkgeyBib2R5IHsgcGFkZGluZzogMTRweDsgfSAuY2FyZCB7IHBhZGRpbmc6IDIwcHg7IGJvcmRlci1yYWRpdXM6IDIwcHg7IH0gLm9wdGlvbnMgeyBmbGV4LWRpcmVjdGlvbjogY29sdW1uOyB9IC5yZWRpcmVjdCB7IHBhZGRpbmc6IDI2cHggMjBweDsgfSB9IDwvc3R5bGU+PC9oZWFkPjxib2R5PjxtYWluIGNsYXNzPSJhcHAiPjxzZWN0aW9uIGNsYXNzPSJjYXJkIj48aGVhZGVyIGNsYXNzPSJoZWFkZXIiPjxoMT5taHNjYyBMaW5rIFNob3J0ZW5lcjwvaDE+PHA+U2hvcnRlbiBhIFVSTCBhbmQgaW5zdGFudGx5IGNyZWF0ZSBhIHNjYW5uYWJsZSBRUiBjb2RlLjwvcD48L2hlYWRlcj48ZGl2IGNsYXNzPSJmaWVsZCI+PGxhYmVsIGZvcj0ibG9uZ1VybCI+WW91ciBVUkw8L2xhYmVsPjxpbnB1dCBjbGFzcz0idXJsLWlucHV0IiB0eXBlPSJ1cmwiIGlkPSJsb25nVXJsIiBwbGFjZWhvbGRlcj0iaHR0cHM6Ly95b3V0dWJlLmNvbS9pZGZrbWF5YmVsaW5rZXhhbXBsZSIgYXV0b2NvbXBsZXRlPSJ1cmwiIHNwZWxsY2hlY2s9ImZhbHNlIiA+PC9kaXY+PGRpdiBjbGFzcz0ib3B0aW9ucyI+PGxhYmVsIGNsYXNzPSJ0b2dnbGUiPjxzcGFuPuKcqCBFbW9qaSBsaW5rczwvc3Bhbj48aW5wdXQgdHlwZT0iY2hlY2tib3giIGlkPSJlbmFibGVFbW9qaSIgY2hlY2tlZD48L2xhYmVsPjxsYWJlbCBjbGFzcz0idG9nZ2xlIj48c3Bhbj7wn5OxIFFSIGNvZGU8L3NwYW4+PGlucHV0IHR5cGU9ImNoZWNrYm94IiBpZD0iZW5hYmxlUVIiIGNoZWNrZWQ+PC9sYWJlbD48L2Rpdj48ZGl2IGNsYXNzPSJxci1zZXR0aW5ncyIgaWQ9InFyU2V0dGluZ3MiPjxkaXYgY2xhc3M9InFyLXNldHRpbmdzLXRvcCI+PGxhYmVsIGZvcj0icXJMZXZlbCI+8J+boe+4jyBRUiBlcnJvciBjb3JyZWN0aW9uPC9sYWJlbD48c3BhbiBjbGFzcz0iYmFkZ2UiIGlkPSJzbGlkZXJMYWJlbCI+TG93IMK3IEw8L3NwYW4+PC9kaXY+PGlucHV0IHR5cGU9InJhbmdlIiBpZD0icXJMZXZlbCIgbWluPSIwIiBtYXg9IjMiIHZhbHVlPSIwIiBzdGVwPSIxIj48L2Rpdj48ZGl2IGlkPSJvdXRwdXQiIGNsYXNzPSJyZXN1bHQiIGhpZGRlbj48ZGl2IGNsYXNzPSJyZXN1bHQtdGl0bGUiPllvdXIgc2hvcnQgbGluayDinKg8L2Rpdj48YSBpZD0ic2hvcnRMaW5rIiBjbGFzcz0ic2hvcnQtbGluayIgaHJlZj0iIyIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciI+PC9hPjxidXR0b24gY2xhc3M9ImNvcHktYnV0dG9uIiBpZD0iY29weUJ1dHRvbiIgdHlwZT0iYnV0dG9uIj7wn5OLIENvcHkgc2hvcnQgbGluazwvYnV0dG9uPjxkaXYgaWQ9InFyY29kZSI+PC9kaXY+PC9kaXY+PC9zZWN0aW9uPjwvbWFpbj48c2NyaXB0PiBjb25zdCBFTU9KSVMgPSBbICfwn5iAJywgJ/CfmIMnLCAn8J+YhCcsICfwn5iBJywgJ/CfmIYnLCAn8J+YhScsICfwn6SjJywgJ/CfmIInLCAn8J+ZgicsICfwn5mDJywgJ/CfmIknLCAn8J+YiicsICfwn5iHJywgJ/CfpbAnLCAn8J+YjScsICfwn6SpJywgJ/CfmJgnLCAn8J+YjicsICfwn6STJywgJ/Cfp5AnLCAn8J+koCcsICfwn6WzJywgJ/CfmLonLCAn8J+YuCcsICfwn5i5JywgJ/CfmLsnLCAn8J+YvCcsICfwn5i9JywgJ/CfmYAnLCAn8J+YvycsICfwn5i+JywgJ/CfkLYnLCAn8J+QsScsICfwn5CtJywgJ/CfkLknLCAn8J+QsCcsICfwn6aKJywgJ/CfkLsnLCAn8J+QvCcsICfwn5CoJywgJ/CfkK8nLCAn8J+mgScsICfwn5CuJywgJ/CfkLcnLCAn8J+QuCcsICfwn5C1JywgJ/CfmYgnLCAn8J+ZiScsICfwn5mKJywgJ/CfkJknLCAn8J+mhCcsICfwn5CdJywgJ/CfposnLCAn8J+QoicsICfwn5CsJywgJ/CfkLMnLCAn8J+miCcsICfwn5CKJywgJ/CfppYnLCAn8J+mlScsICfwn4y4JywgJ/CfjLonLCAn8J+MuycsICfwn4y5JywgJ/CfjLcnLCAn8J+MsScsICfwn4yyJywgJ/CfjLMnLCAn8J+NgCcsICfwn42BJywgJ/CfjYInLCAn8J+NgycsICfwn4yIJywgJ+KYgO+4jycsICfwn4yk77iPJywgJ/CfjJknLCAn4q2QJywgJ/CfjJ8nLCAn4pyoJywgJ/CfkqsnLCAn8J+UpScsICfwn5KlJywgJ+KaoScsICfinYTvuI8nLCAn4piE77iPJywgJ/CfjIonLCAn8J+NjicsICfwn42KJywgJ/CfjYsnLCAn8J+NiScsICfwn42HJywgJ/CfjZMnLCAn8J+rkCcsICfwn42SJywgJ/CfpZ0nLCAn8J+NjScsICfwn6WtJywgJ/CfjZEnLCAn8J+NlScsICfwn42UJywgJ/CfjZ8nLCAn8J+MrScsICfwn4yuJywgJ/CfjK8nLCAn8J+NvycsICfwn42pJywgJ/CfjaonLCAn8J+OgicsICfwn42wJywgJ/Cfp4EnLCAn8J+NrScsICfwn42rJywgJ/CfmoAnLCAn8J+buCcsICfwn5qXJywgJ/Cfj47vuI8nLCAn8J+Pje+4jycsICfwn5qyJywgJ+KciO+4jycsICfwn5qBJywgJ/CfmqInLCAn8J+OqCcsICfwn46uJywgJ/CfjrInLCAn8J+OrycsICfwn464JywgJ/CfjqcnLCAn8J+OpCcsICfwn46sJywgJ/Cfj4YnLCAn8J+lhycsICfimr0nLCAn8J+PgCcsICfwn4+IJywgJ+KavicsICfwn46+JywgJ/Cfko4nLCAn8J+SsCcsICfwn5KhJywgJ/CflK4nLCAn8J+OgScsICfwn46IJywgJ/CfjoknLCAn8J+OiicsICfinaTvuI8nLCAn8J+noScsICfwn5KbJywgJ/CfkponLCAn8J+SmScsICfwn5KcJywgJ/CflqQnLCAn8J+kjScsICfwn6SOJywgJ/CfkpYnLCAn8J+SlycsICfwn5KTJywgJ/Cfkp4nLCAn8J+SlScsICfwn5KvJywgJ/CfkZEnLCAn8J+RvicsICfwn6SWJywgJ/Cfkb0nLCAn8J+RuycsICfwn5KAJywgJ+KYoO+4jycsICfwn5iIJywgJ/Cfkb8nLCAn8J+OgycsICfwn6SvJywgJ/CfpbYnLCAn8J+ltScsICfwn5i0JywgJ/CfpJQnLCAn8J+ZgycsICfwn6ugJywgJ/CfkY0nLCAn8J+RjicsICfwn5GPJywgJ/CfmYwnLCAn8J+rticsICfwn6SdJywgJ+KcjO+4jycsICfwn6SeJywgJ/CfpJ8nLCAn8J+kmCcsICfwn5GMJywgJ/CfkqonLCAn8J+roScsICfwn5GAJywgJ/Cfp6AnLCAn8J+rgCcgXTsgY29uc3QgcXJMZXZlbHMgPSBbIHsgbmFtZTogJ0xvdyDCtyBMJywgbGV2ZWw6IFFSQ29kZS5Db3JyZWN0TGV2ZWwuTCB9LCB7IG5hbWU6ICdNZWRpdW0gwrcgTScsIGxldmVsOiBRUkNvZGUuQ29ycmVjdExldmVsLk0gfSwgeyBuYW1lOiAnUXVhcnRpbGUgwrcgUScsIGxldmVsOiBRUkNvZGUuQ29ycmVjdExldmVsLlEgfSwgeyBuYW1lOiAnSGlnaCDCtyBIJywgbGV2ZWw6IFFSQ29kZS5Db3JyZWN0TGV2ZWwuSCB9IF07IGxldCBjdXJyZW50U2hvcnRJZCA9ICcnOyBsZXQgZ2VuZXJhdGlvblRpbWVyOyBjb25zdCBsb25nVXJsID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2xvbmdVcmwnKTsgY29uc3QgZW5hYmxlRW1vamkgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnZW5hYmxlRW1vamknKTsgY29uc3QgZW5hYmxlUVIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnZW5hYmxlUVInKTsgY29uc3QgcXJMZXZlbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdxckxldmVsJyk7IGNvbnN0IHFyU2V0dGluZ3MgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncXJTZXR0aW5ncycpOyBjb25zdCBzbGlkZXJMYWJlbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzbGlkZXJMYWJlbCcpOyBjb25zdCBvdXRwdXQgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnb3V0cHV0Jyk7IGNvbnN0IHNob3J0TGluayA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzaG9ydExpbmsnKTsgY29uc3QgY29weUJ1dHRvbiA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjb3B5QnV0dG9uJyk7IGNvbnN0IHFyQ29kZSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdxcmNvZGUnKTsgZnVuY3Rpb24gY3JlYXRlU2hvcnRJZCgpIHsgaWYgKGVuYWJsZUVtb2ppLmNoZWNrZWQpIHsgcmV0dXJuIEFycmF5LmZyb20oeyBsZW5ndGg6IDQgfSwgKCkgPT4gRU1PSklTW01hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIEVNT0pJUy5sZW5ndGgpXSApLmpvaW4oJycpOyB9IHJldHVybiBNYXRoLnJhbmRvbSgpLnRvU3RyaW5nKDM2KS5zdWJzdHJpbmcoMiwgNyk7IH0gZnVuY3Rpb24gZW5jb2RlVXJsRm9yUVIodXJsKSB7IGNvbnN0IGhhc2hJbmRleCA9IHVybC5pbmRleE9mKCcjJyk7IGlmIChoYXNoSW5kZXggPT09IC0xKSB7IHJldHVybiB1cmw7IH0gY29uc3QgYmFzZSA9IHVybC5zbGljZSgwLCBoYXNoSW5kZXgpOyBjb25zdCBoYXNoID0gdXJsLnNsaWNlKGhhc2hJbmRleCArIDEpOyByZXR1cm4gYCR7YmFzZX0jJHtlbmNvZGVVUklDb21wb25lbnQoaGFzaCl9YDsgfSBmdW5jdGlvbiBzYW5pdGl6ZVVybCh1cmwpIHsgaWYgKCF1cmwpIHJldHVybiAnJzsgaWYgKCEvXmh0dHBzPzpcL1wvL2kudGVzdCh1cmwpKSB7IHJldHVybiAnaHR0cHM6Ly8nICsgdXJsOyB9IHJldHVybiB1cmw7IH0gZnVuY3Rpb24gZ2VuZXJhdGUoZm9yY2VOZXdJZCA9IGZhbHNlKSB7IGxldCBpbnB1dCA9IGxvbmdVcmwudmFsdWUudHJpbSgpOyBzbGlkZXJMYWJlbC50ZXh0Q29udGVudCA9IHFyTGV2ZWxzW051bWJlcihxckxldmVsLnZhbHVlKV0ubmFtZTsgcXJTZXR0aW5ncy5oaWRkZW4gPSAhZW5hYmxlUVIuY2hlY2tlZDsgaWYgKCFpbnB1dCkgeyBvdXRwdXQuaGlkZGVuID0gdHJ1ZTsgcXJDb2RlLmlubmVySFRNTCA9ICcnOyBjdXJyZW50U2hvcnRJZCA9ICcnOyByZXR1cm47IH0gaW5wdXQgPSBzYW5pdGl6ZVVybChpbnB1dCk7IHRyeSB7IG5ldyBVUkwoaW5wdXQpOyB9IGNhdGNoIHsgb3V0cHV0LmhpZGRlbiA9IHRydWU7IHJldHVybjsgfSBpZiAoZm9yY2VOZXdJZCB8fCAhY3VycmVudFNob3J0SWQpIHsgY3VycmVudFNob3J0SWQgPSBjcmVhdGVTaG9ydElkKCk7IH0gbG9jYWxTdG9yYWdlLnNldEl0ZW0oYGxpbmtfJHtjdXJyZW50U2hvcnRJZH1gLCBpbnB1dCk7IGNvbnN0IGZ1bGxVcmwgPSBgJHt3aW5kb3cubG9jYXRpb24ub3JpZ2lufSR7d2luZG93LmxvY2F0aW9uLnBhdGhuYW1lfSMke2N1cnJlbnRTaG9ydElkfWA7IGNvbnN0IHFyVXJsID0gZW5jb2RlVXJsRm9yUVIoZnVsbFVybCk7IHNob3J0TGluay5ocmVmID0gZnVsbFVybDsgc2hvcnRMaW5rLnRleHRDb250ZW50ID0gZnVsbFVybDsgY29weUJ1dHRvbi50ZXh0Q29udGVudCA9ICfwn5OLIENvcHkgc2hvcnQgbGluayc7IGNvcHlCdXR0b24uY2xhc3NMaXN0LnJlbW92ZSgnY29waWVkJyk7IHFyQ29kZS5pbm5lckhUTUwgPSAnJzsgaWYgKGVuYWJsZVFSLmNoZWNrZWQpIHsgbmV3IFFSQ29kZShxckNvZGUsIHsgdGV4dDogcXJVcmwsIHdpZHRoOiAxODAsIGhlaWdodDogMTgwLCBjb3JyZWN0TGV2ZWw6IHFyTGV2ZWxzW051bWJlcihxckxldmVsLnZhbHVlKV0ubGV2ZWwgfSk7IH0gb3V0cHV0LmhpZGRlbiA9IGZhbHNlOyB9IGZ1bmN0aW9uIHNjaGVkdWxlR2VuZXJhdGlvbihmb3JjZU5ld0lkID0gZmFsc2UpIHsgY2xlYXJUaW1lb3V0KGdlbmVyYXRpb25UaW1lcik7IGdlbmVyYXRpb25UaW1lciA9IHNldFRpbWVvdXQoKCkgPT4geyBnZW5lcmF0ZShmb3JjZU5ld0lkKTsgfSwgMzAwKTsgfSBhc3luYyBmdW5jdGlvbiBjb3B5U2hvcnRMaW5rKCkgeyB0cnkgeyBhd2FpdCBuYXZpZ2F0b3IuY2xpcGJvYXJkLndyaXRlVGV4dChzaG9ydExpbmsuaHJlZik7IGNvcHlCdXR0b24udGV4dENvbnRlbnQgPSAn4pyFIENvcGllZCEnOyBjb3B5QnV0dG9uLmNsYXNzTGlzdC5hZGQoJ2NvcGllZCcpOyBzZXRUaW1lb3V0KCgpID0+IHsgY29weUJ1dHRvbi50ZXh0Q29udGVudCA9ICfwn5OLIENvcHkgc2hvcnQgbGluayc7IGNvcHlCdXR0b24uY2xhc3NMaXN0LnJlbW92ZSgnY29waWVkJyk7IH0sIDE4MDApOyB9IGNhdGNoIHsgY29uc3QgdGV4dGFyZWEgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCd0ZXh0YXJlYScpOyB0ZXh0YXJlYS52YWx1ZSA9IHNob3J0TGluay5ocmVmOyB0ZXh0YXJlYS5zdHlsZS5wb3NpdGlvbiA9ICdmaXhlZCc7IHRleHRhcmVhLnN0eWxlLm9wYWNpdHkgPSAnMCc7IGRvY3VtZW50LmJvZHkuYXBwZW5kQ2hpbGQodGV4dGFyZWEpOyB0ZXh0YXJlYS5zZWxlY3QoKTsgZG9jdW1lbnQuZXhlY0NvbW1hbmQoJ2NvcHknKTsgdGV4dGFyZWEucmVtb3ZlKCk7IGNvcHlCdXR0b24udGV4dENvbnRlbnQgPSAn4pyFIENvcGllZCEnOyBjb3B5QnV0dG9uLmNsYXNzTGlzdC5hZGQoJ2NvcGllZCcpOyBzZXRUaW1lb3V0KCgpID0+IHsgY29weUJ1dHRvbi50ZXh0Q29udGVudCA9ICfwn5OLIENvcHkgc2hvcnQgbGluayc7IGNvcHlCdXR0b24uY2xhc3NMaXN0LnJlbW92ZSgnY29waWVkJyk7IH0sIDE4MDApOyB9IH0gZnVuY3Rpb24gc2hvd1JlZGlyZWN0U2NyZWVuKHN0b3JlZFVybCkgeyBkb2N1bWVudC5ib2R5LmlubmVySFRNTCA9IGAgPG1haW4gY2xhc3M9InJlZGlyZWN0Ij48ZGl2IGNsYXNzPSJyZWRpcmVjdC1pY29uIj7wn5qAPC9kaXY+PGgyPlJlZGlyZWN0aW5nIHlvdS4uLjwvaDI+PHA+SGFuZyB0aWdodCEgVGFraW5nIHlvdSB0byB5b3VyIGRlc3RpbmF0aW9uLjwvcD48c3BhbiBjbGFzcz0icmVkaXJlY3QtdXJsIj4ke3N0b3JlZFVybH08L3NwYW4+PC9tYWluPiBgOyBzZXRUaW1lb3V0KCgpID0+IHsgd2luZG93LmxvY2F0aW9uLnJlcGxhY2Uoc3RvcmVkVXJsKTsgfSwgNzAwKTsgfSBmdW5jdGlvbiBjaGVja0FuZFJlZGlyZWN0KCkgeyBjb25zdCBoYXNoID0gd2luZG93LmxvY2F0aW9uLmhhc2guc2xpY2UoMSk7IGlmICghaGFzaCkgeyByZXR1cm47IH0gbGV0IHNob3J0SWQ7IHRyeSB7IHNob3J0SWQgPSBkZWNvZGVVUklDb21wb25lbnQoaGFzaCk7IH0gY2F0Y2ggeyBzaG9ydElkID0gaGFzaDsgfSBjb25zdCBzdG9yZWRVcmwgPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShgbGlua18ke3Nob3J0SWR9YCk7IGlmIChzdG9yZWRVcmwpIHsgc2hvd1JlZGlyZWN0U2NyZWVuKHN0b3JlZFVybCk7IH0gfSBsb25nVXJsLmFkZEV2ZW50TGlzdGVuZXIoJ2lucHV0JywgKCkgPT4geyBjdXJyZW50U2hvcnRJZCA9ICcnOyBzY2hlZHVsZUdlbmVyYXRpb24odHJ1ZSk7IH0pOyBlbmFibGVFbW9qaS5hZGRFdmVudExpc3RlbmVyKCdjaGFuZ2UnLCAoKSA9PiB7IGN1cnJlbnRTaG9ydElkID0gJyc7IGdlbmVyYXRlKHRydWUpOyB9KTsgZW5hYmxlUVIuYWRkRXZlbnRMaXN0ZW5lcignY2hhbmdlJywgKCkgPT4geyBnZW5lcmF0ZShmYWxzZSk7IH0pOyBxckxldmVsLmFkZEV2ZW50TGlzdGVuZXIoJ2lucHV0JywgKCkgPT4geyBnZW5lcmF0ZShmYWxzZSk7IH0pOyBjb3B5QnV0dG9uLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJywgY29weVNob3J0TGluayk7IHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdsb2FkJywgY2hlY2tBbmRSZWRpcmVjdCk7IHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdoYXNoY2hhbmdlJywgY2hlY2tBbmRSZWRpcmVjdCk7IDwvc2NyaXB0PjwvYm9keT48L2h0bWw+"))));</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mhscc</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #080606;
+      color: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(239, 68, 68, 0.2), transparent 32%),
+        radial-gradient(circle at 85% 90%, rgba(127, 29, 29, 0.18), transparent 32%),
+        linear-gradient(135deg, #050505 0%, #160707 48%, #050505 100%);
+    }
+
+    .app {
+      width: min(100%, 520px);
+    }
+
+    .card {
+      padding: 28px;
+      border: 1px solid rgba(239, 68, 68, 0.16);
+      border-radius: 24px;
+      background: rgba(20, 10, 10, 0.84);
+      box-shadow:
+        0 24px 70px rgba(0, 0, 0, 0.5),
+        0 0 50px rgba(127, 29, 29, 0.08);
+      backdrop-filter: blur(18px);
+    }
+
+    .header {
+      margin-bottom: 24px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 1.7rem;
+      letter-spacing: -0.04em;
+    }
+
+    .header p {
+      margin: 7px 0 0;
+      color: #a1a1aa;
+      font-size: 0.92rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .field label {
+      color: #d4d4d8;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .url-input {
+      width: 100%;
+      height: 52px;
+      padding: 0 16px;
+      border: 1px solid #3f2424;
+      border-radius: 14px;
+      outline: none;
+      background: #0d0808;
+      color: #fff;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+    }
+
+    .url-input::placeholder {
+      color: #71717a;
+    }
+
+    .url-input:focus {
+      border-color: #ef4444;
+      box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.12);
+    }
+
+    .options {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .toggle {
+      flex: 1;
+      min-height: 48px;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border: 1px solid #3f2424;
+      border-radius: 14px;
+      background: #0d0808;
+      cursor: pointer;
+      user-select: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .toggle:hover {
+      border-color: #7f1d1d;
+      background: #140909;
+    }
+
+    .toggle span {
+      color: #d4d4d8;
+      font-size: 0.82rem;
+    }
+
+    .toggle input {
+      width: 18px;
+      height: 18px;
+      margin: 0;
+      accent-color: #ef4444;
+    }
+
+    .qr-settings {
+      margin-top: 14px;
+      padding: 14px;
+      border: 1px solid #3f2424;
+      border-radius: 14px;
+      background: #0d0808;
+    }
+
+    .qr-settings-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .qr-settings label {
+      color: #d4d4d8;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .badge {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #2a0d0d;
+      color: #fca5a5;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: #ef4444;
+      cursor: pointer;
+    }
+
+    .result {
+      margin-top: 18px;
+      padding: 20px;
+      border: 1px solid rgba(239, 68, 68, 0.24);
+      border-radius: 18px;
+      background:
+        linear-gradient(145deg, rgba(42, 15, 15, 0.96), rgba(15, 7, 7, 0.96));
+      animation: appear 0.25s ease;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.025);
+    }
+
+    .result-title {
+      margin-bottom: 10px;
+      color: #a1a1aa;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .short-link {
+      display: block;
+      padding: 12px;
+      border-radius: 12px;
+      background: #080505;
+      color: #f87171;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      transition: 0.2s ease;
+    }
+
+    .short-link:hover {
+      color: #fca5a5;
+      background: #100707;
+    }
+
+    .copy-button {
+      width: 100%;
+      height: 44px;
+      margin-top: 10px;
+      border: 1px solid #7f1d1d;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #991b1b, #450a0a);
+      color: #fff;
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .copy-button:hover {
+      border-color: #ef4444;
+      background: linear-gradient(135deg, #b91c1c, #7f1d1d);
+      transform: translateY(-1px);
+    }
+
+    .copy-button:active {
+      transform: translateY(0);
+    }
+
+    .copy-button.copied {
+      border-color: #16a34a;
+      background: linear-gradient(135deg, #15803d, #14532d);
+    }
+
+    #qrcode {
+      width: 180px;
+      height: 180px;
+      margin: 16px auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #fff;
+    }
+
+    #qrcode:empty {
+      display: none;
+    }
+
+    #qrcode canvas,
+    #qrcode img {
+      display: block !important;
+      width: 180px !important;
+      height: 180px !important;
+      max-width: 180px !important;
+      max-height: 180px !important;
+      padding: 10px;
+      margin: 0 !important;
+      border: 0;
+      border-radius: 16px;
+      background: #fff;
+      image-rendering: pixelated;
+      object-fit: contain;
+    }
+
+    .redirect {
+      width: min(100%, 520px);
+      padding: 32px;
+      text-align: center;
+      border: 1px solid rgba(239, 68, 68, 0.2);
+      border-radius: 24px;
+      background: rgba(20, 10, 10, 0.88);
+      box-shadow:
+        0 24px 70px rgba(0, 0, 0, 0.5),
+        0 0 50px rgba(127, 29, 29, 0.1);
+      backdrop-filter: blur(18px);
+      animation: appear 0.25s ease;
+    }
+
+    .redirect-icon {
+      margin-bottom: 14px;
+      font-size: 2.5rem;
+    }
+
+    .redirect h2 {
+      margin: 0;
+      color: #f8fafc;
+      font-size: 1.25rem;
+    }
+
+    .redirect p {
+      margin: 10px 0 0;
+      color: #a1a1aa;
+      font-size: 0.9rem;
+      overflow-wrap: anywhere;
+    }
+
+    .redirect-url {
+      display: block;
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #080505;
+      color: #f87171;
+      font-size: 0.8rem;
+      overflow-wrap: anywhere;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 14px;
+      }
+
+      .card {
+        padding: 20px;
+        border-radius: 20px;
+      }
+
+      .options {
+        flex-direction: column;
+      }
+
+      .redirect {
+        padding: 26px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <header class="header">
+        <h1>mhscc Link Shortener</h1>
+        <p>Shorten a URL and instantly create a scannable QR code.</p>
+      </header>
+
+      <div class="field">
+        <label for="longUrl">Your URL</label>
+        <input
+          class="url-input"
+          type="url"
+          id="longUrl"
+          placeholder="https://youtube.com/idfkmaybelinkexample"
+          autocomplete="url"
+          spellcheck="false"
+        >
+      </div>
+
+      <div class="options">
+        <label class="toggle">
+          <span>✨ Emoji links</span>
+          <input type="checkbox" id="enableEmoji" checked>
+        </label>
+
+        <label class="toggle">
+          <span>📱 QR code</span>
+          <input type="checkbox" id="enableQR" checked>
+        </label>
+      </div>
+
+      <div class="qr-settings" id="qrSettings">
+        <div class="qr-settings-top">
+          <label for="qrLevel">🛡️ QR error correction</label>
+          <span class="badge" id="sliderLabel">Low · L</span>
+        </div>
+        <input type="range" id="qrLevel" min="0" max="3" value="0" step="1">
+      </div>
+
+      <div id="output" class="result" hidden>
+        <div class="result-title">Your short link ✨</div>
+        <a id="shortLink" class="short-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+        <button class="copy-button" id="copyButton" type="button">📋 Copy short link</button>
+        <div id="qrcode"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const EMOJIS = [
+      '😀', '😃', '😄', '😁', '😆', '😅', '🤣', '😂',
+      '🙂', '🙃', '😉', '😊', '😇', '🥰', '😍', '🤩',
+      '😘', '😎', '🤓', '🧐', '🤠', '🥳', '😺', '😸',
+      '😹', '😻', '😼', '😽', '🙀', '😿', '😾', '🐶',
+      '🐱', '🐭', '🐹', '🐰', '🦊', '🐻', '🐼', '🐨',
+      '🐯', '🦁', '🐮', '🐷', '🐸', '🐵', '🙈', '🙉',
+      '🙊', '🐙', '🦄', '🐝', '🦋', '🐢', '🐬', '🐳',
+      '🦈', '🐊', '🦖', '🦕', '🌸', '🌺', '🌻', '🌹',
+      '🌷', '🌱', '🌲', '🌳', '🍀', '🍁', '🍂', '🍃',
+      '🌈', '☀️', '🌤️', '🌙', '⭐', '🌟', '✨', '💫',
+      '🔥', '💥', '⚡', '❄️', '☄️', '🌊', '🍎', '🍊',
+      '🍋', '🍉', '🍇', '🍓', '🫐', '🍒', '🥝', '🍍',
+      '🥭', '🍑', '🍕', '🍔', '🍟', '🌭', '🌮', '🌯',
+      '🍿', '🍩', '🍪', '🎂', '🍰', '🧁', '🍭', '🍫',
+      '🚀', '🛸', '🚗', '🏎️', '🏍️', '🚲', '✈️', '🚁',
+      '🚢', '🎨', '🎮', '🎲', '🎯', '🎸', '🎧', '🎤',
+      '🎬', '🏆', '🥇', '⚽', '🏀', '🏈', '⚾', '🎾',
+      '💎', '💰', '💡', '🔮', '🎁', '🎈', '🎉', '🎊',
+      '❤️', '🧡', '💛', '💚', '💙', '💜', '🖤', '🤍',
+      '🤎', '💖', '💗', '💓', '💞', '💕', '💯', '👑',
+      '👾', '🤖', '👽', '👻', '💀', '☠️', '😈', '👿',
+      '🎃', '🤯', '🥶', '🥵', '😴', '🤔', '🙃', '🫠',
+      '👍', '👎', '👏', '🙌', '🫶', '🤝', '✌️', '🤞',
+      '🤟', '🤘', '👌', '💪', '🫡', '👀', '🧠', '🫀'
+    ];
+
+    const qrLevels = [
+      { name: 'Low · L', level: QRCode.CorrectLevel.L },
+      { name: 'Medium · M', level: QRCode.CorrectLevel.M },
+      { name: 'Quartile · Q', level: QRCode.CorrectLevel.Q },
+      { name: 'High · H', level: QRCode.CorrectLevel.H }
+    ];
+
+    let currentShortId = '';
+    let generationTimer;
+
+    const longUrl = document.getElementById('longUrl');
+    const enableEmoji = document.getElementById('enableEmoji');
+    const enableQR = document.getElementById('enableQR');
+    const qrLevel = document.getElementById('qrLevel');
+    const qrSettings = document.getElementById('qrSettings');
+    const sliderLabel = document.getElementById('sliderLabel');
+    const output = document.getElementById('output');
+    const shortLink = document.getElementById('shortLink');
+    const copyButton = document.getElementById('copyButton');
+    const qrCode = document.getElementById('qrcode');
+
+    function createShortId() {
+      if (enableEmoji.checked) {
+        return Array.from({ length: 4 }, () =>
+          EMOJIS[Math.floor(Math.random() * EMOJIS.length)]
+        ).join('');
+      }
+
+      return Math.random().toString(36).substring(2, 7);
+    }
+
+    function encodeUrlForQR(url) {
+      const hashIndex = url.indexOf('#');
+
+      if (hashIndex === -1) {
+        return url;
+      }
+
+      const base = url.slice(0, hashIndex);
+      const hash = url.slice(hashIndex + 1);
+
+      return `${base}#${encodeURIComponent(hash)}`;
+    }
+
+    function sanitizeUrl(url) {
+      if (!url) return '';
+      if (!/^https?:\/\//i.test(url)) {
+        return 'https://' + url;
+      }
+      return url;
+    }
+
+    function generate(forceNewId = false) {
+      let input = longUrl.value.trim();
+
+      sliderLabel.textContent = qrLevels[Number(qrLevel.value)].name;
+      qrSettings.hidden = !enableQR.checked;
+
+      if (!input) {
+        output.hidden = true;
+        qrCode.innerHTML = '';
+        currentShortId = '';
+        return;
+      }
+
+      input = sanitizeUrl(input);
+
+      try {
+        new URL(input);
+      } catch {
+        output.hidden = true;
+        return;
+      }
+
+      if (forceNewId || !currentShortId) {
+        currentShortId = createShortId();
+      }
+
+      localStorage.setItem(`link_${currentShortId}`, input);
+
+      const fullUrl = `${window.location.origin}${window.location.pathname}#${currentShortId}`;
+      const qrUrl = encodeUrlForQR(fullUrl);
+
+      shortLink.href = fullUrl;
+      shortLink.textContent = fullUrl;
+
+      copyButton.textContent = '📋 Copy short link';
+      copyButton.classList.remove('copied');
+
+      qrCode.innerHTML = '';
+
+      if (enableQR.checked) {
+        new QRCode(qrCode, {
+          text: qrUrl,
+          width: 180,
+          height: 180,
+          correctLevel: qrLevels[Number(qrLevel.value)].level
+        });
+      }
+
+      output.hidden = false;
+    }
+
+    function scheduleGeneration(forceNewId = false) {
+      clearTimeout(generationTimer);
+
+      generationTimer = setTimeout(() => {
+        generate(forceNewId);
+      }, 300);
+    }
+
+    async function copyShortLink() {
+      try {
+        await navigator.clipboard.writeText(shortLink.href);
+        copyButton.textContent = '✅ Copied!';
+        copyButton.classList.add('copied');
+
+        setTimeout(() => {
+          copyButton.textContent = '📋 Copy short link';
+          copyButton.classList.remove('copied');
+        }, 1800);
+      } catch {
+        const textarea = document.createElement('textarea');
+        textarea.value = shortLink.href;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        textarea.remove();
+
+        copyButton.textContent = '✅ Copied!';
+        copyButton.classList.add('copied');
+
+        setTimeout(() => {
+          copyButton.textContent = '📋 Copy short link';
+          copyButton.classList.remove('copied');
+        }, 1800);
+      }
+    }
+
+    function showRedirectScreen(storedUrl) {
+      document.body.innerHTML = `
+        <main class="redirect">
+          <div class="redirect-icon">🚀</div>
+          <h2>Redirecting you...</h2>
+          <p>Hang tight! Taking you to your destination.</p>
+          <span class="redirect-url">${storedUrl}</span>
+        </main>
+      `;
+
+      setTimeout(() => {
+        window.location.replace(storedUrl);
+      }, 700);
+    }
+
+    function checkAndRedirect() {
+      const hash = window.location.hash.slice(1);
+
+      if (!hash) {
+        return;
+      }
+
+      let shortId;
+
+      try {
+        shortId = decodeURIComponent(hash);
+      } catch {
+        shortId = hash;
+      }
+
+      const storedUrl = localStorage.getItem(`link_${shortId}`);
+
+      if (storedUrl) {
+        showRedirectScreen(storedUrl);
+      }
+    }
+
+    longUrl.addEventListener('input', () => {
+      currentShortId = '';
+      scheduleGeneration(true);
+    });
+
+    enableEmoji.addEventListener('change', () => {
+      currentShortId = '';
+      generate(true);
+    });
+
+    enableQR.addEventListener('change', () => {
+      generate(false);
+    });
+
+    qrLevel.addEventListener('input', () => {
+      generate(false);
+    });
+
+    copyButton.addEventListener('click', copyShortLink);
+
+    window.addEventListener('load', checkAndRedirect);
+    window.addEventListener('hashchange', checkAndRedirect);
+  </script>
+</body>
+</html>
